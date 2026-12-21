@@ -1,38 +1,26 @@
+<h1 align="center">Ryan Lukas</h1>
+
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/perfil/muralhas-banner.png" />
-    <img src="assets/perfil/muralhas-banner.gif" alt="Ryan Lukas, desenvolvedor full stack. Três muralhas cercam uma cidade ao amanhecer." width="1000" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/perfil/muralha-pixel.png" />
+    <img src="assets/perfil/muralha-pixel.gif" alt="Muralha em pixel art com uma lanterna acesa na torre." width="336" height="84" />
   </picture>
 </p>
 
 <p align="center">
+  Desenvolvedor full stack · Goiânia, GO<br />
   <a href="https://biography-murex.vercel.app/">Portfólio</a> · <a href="https://instagram.com/r.lukasb">Instagram</a> · <a href="mailto:mandrakedafavela82@gmail.com">E-mail</a>
 </p>
 
-## Muralha Maria · Sobre mim
+### Muralha Maria · Sobre
 
-Sou Ryan, desenvolvedor full stack em Goiânia. Crio aplicações web, painéis comerciais e automações para reduzir trabalho manual. Meu trabalho vai da interface ao banco de dados, passando pelas integrações que fazem o sistema funcionar no dia a dia.
+Crio aplicações web, sistemas comerciais e automações para reduzir trabalho manual.
 
-## Muralha Rose · Projetos
+### Muralha Rose · Projetos
 
-| Projeto | O que faz |
-| --- | --- |
-| [Mimo Studio](https://github.com/Ryanluskas/mimo-studio) | Vitrine 3D para personalizar canecas e montar orçamentos. |
-| [Mikasa](https://github.com/Ryanluskas/mikasa) | App que cruza finanças, hábitos e rotina para mostrar padrões do dia a dia. |
-| [CapitalCred](https://github.com/Ryanluskas/capital-cred-site) | Site institucional com captação de leads e atendimento via WhatsApp. |
-| [Vez](https://github.com/Ryanluskas/vez) | Agente de WhatsApp com IA e fila de atendimento humano para simulações de crédito. |
-| [ArqueiroBot](https://github.com/Ryanluskas/arqueiro-bot) | Automação em Python para simulações de crédito em lote. |
+[Mimo Studio](https://github.com/Ryanluskas/mimo-studio) · [Mikasa](https://github.com/Ryanluskas/mikasa) · [CapitalCred](https://github.com/Ryanluskas/capital-cred-site) · [Vez](https://github.com/Ryanluskas/vez) · [ArqueiroBot](https://github.com/Ryanluskas/arqueiro-bot)
 
-## Muralha Sina · Ferramentas
+### Muralha Sina · Stack
 
-- **Web** · Next.js, React e TypeScript
-- **Dados** · PostgreSQL, Supabase e Prisma
-- **Automação** · Python e Playwright
-
-<p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/perfil/muralhas-rodape.png" />
-    <img src="assets/perfil/muralhas-rodape.gif" alt="Névoa passando sobre as torres de uma muralha ao entardecer." width="960" />
-  </picture>
-</p>
+Next.js · React · TypeScript · Python · Playwright · Supabase
 
