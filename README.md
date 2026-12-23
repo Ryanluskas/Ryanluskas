@@ -6,31 +6,37 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ryanlukasdev/">LinkedIn</a> ·
   <a href="https://biography-murex.vercel.app/">Portfólio</a> ·
-  <a href="https://github.com/Ryanluskas">GitHub</a> ·
-  <a href="mailto:mandrakedafavela82@gmail.com">Contato</a>
+  <a href="https://www.linkedin.com/in/ryanlukasdev/">LinkedIn</a>
 </p>
 
 ## Sobre mim <sub>· Muralha Maria</sub>
 
-Desenvolvo sistemas empresariais, aplicações web e produtos SaaS, com foco em automações e integrações. Tenho formação técnica em **Desenvolvimento de Sistemas pelo SENAI Goiás** e trabalho da interface ao banco de dados.
+Sou desenvolvedor full stack e construo sistemas empresariais, produtos SaaS e automações de processos. Uso **Next.js, TypeScript e Python** para desenvolver interfaces, APIs e integrações entre sistemas.
+
+Atualmente curso **Desenvolvimento de Sistemas no SENAI Goiás**.
 
 ## Projetos <sub>· Muralha Rose</sub>
 
-**[CoreSys](https://coresys.vercel.app/)** · CRM para equipes comerciais, com funil de vendas e acompanhamento de métricas.<br /><sub>Next.js · Node.js · TypeScript · PostgreSQL</sub>
+### CoreSys · Projeto principal
 
-**[Allana Bot](https://github.com/Ryanluskas/allana-simulacoes)** · Central de simulações pelo WhatsApp, com fila e painel em tempo real.<br /><sub>Python · FastAPI · Playwright · Docker</sub>
+Meu principal produto comercial é um CRM SaaS para equipes de crédito consignado. Ele reúne cadastro de clientes, funil de vendas em Kanban, indicadores comerciais e acompanhamento de comissões.
 
-**[ArqueiroBot](https://github.com/Ryanluskas/arqueiro-bot)** · Simulações de crédito em lote com interface desktop e exportação em planilhas.<br /><sub>Python · Playwright · pandas · openpyxl</sub>
+[Conhecer o CoreSys](https://coresys.vercel.app/)<br /><sub>Next.js · TypeScript · Prisma · PostgreSQL</sub>
 
-**[Bot Empresário](https://github.com/Ryanluskas/bot-empresario)** · Aplicativo desktop para executar simulações de crédito e filtrar resultados.<br /><sub>Python · Playwright · CustomTkinter</sub>
+### Outros projetos
 
-**[Mimo Studio](https://github.com/Ryanluskas/mimo-studio)** · Vitrine 3D para personalizar canecas e montar pedidos de orçamento.<br /><sub>Next.js · Three.js · React Three Fiber · GSAP</sub>
+**[Vez](https://github.com/Ryanluskas/vez)** · Agente de WhatsApp com IA que atende conversas de rotina e encaminha dúvidas sobre valores para a fila de consultores.<br /><sub>Next.js · TypeScript · Supabase · Evolution API</sub>
 
-**[Mikasa](https://github.com/Ryanluskas/mikasa)** · Organizador pessoal que cruza finanças, hábitos e rotina para identificar padrões.<br /><sub>Next.js · TypeScript · Prisma · SQLite</sub>
+**[Allana Bot](https://github.com/Ryanluskas/allana-simulacoes)** · Central de simulações de crédito pelo WhatsApp, com fila de solicitações e painel de acompanhamento em tempo real.<br /><sub>Python · FastAPI · Playwright · Docker</sub>
 
-**[Vez](https://github.com/Ryanluskas/vez)** · Agente de WhatsApp com IA e fila de consultores para dúvidas sobre valores.<br /><sub>Next.js · TypeScript · Supabase · Evolution API</sub>
+**[Mikasa](https://github.com/Ryanluskas/mikasa)** · Agenda pessoal que cruza registros de finanças, hábitos e compromissos para mostrar padrões da rotina.<br /><sub>Next.js · TypeScript · Prisma · SQLite</sub>
+
+**[Mimo Studio](https://github.com/Ryanluskas/mimo-studio)** · Vitrine 3D interativa para personalizar canecas e montar pedidos de orçamento. [Ver demonstração](https://personalizadosss.vercel.app/).<br /><sub>Next.js · Three.js · React Three Fiber · GSAP</sub>
+
+**[ArqueiroBot](https://github.com/Ryanluskas/arqueiro-bot)** · Automação desktop para simular crédito consignado em lote e exportar resultados em Excel e CSV.<br /><sub>Python · Playwright · pandas · openpyxl</sub>
+
+**[Bot Empresário](https://github.com/Ryanluskas/bot-empresario)** · Aplicativo desktop que processa planilhas de simulação de crédito e permite filtrar os resultados.<br /><sub>Python · Playwright · CustomTkinter</sub>
 
 ## Stack <sub>· Muralha Sina</sub>
 
@@ -45,4 +51,3 @@ Desenvolvo sistemas empresariais, aplicações web e produtos SaaS, com foco em 
 <p align="center">
   <img src="assets/ackerman/asas.svg" width="420" alt="Emblema em pixel art inspirado nas Asas da Liberdade." />
 </p>
-
