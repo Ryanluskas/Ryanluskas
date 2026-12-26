@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://biography-murex.vercel.app/"><img src="assets/gothic/portfolio.svg" width="105" alt="Portfólio" /></a>
-  <a href="https://www.linkedin.com/in/ryanlukasdev/"><img src="assets/gothic/linkedin.svg" width="105" alt="LinkedIn" /></a>
-  <a href="https://github.com/Ryanluskas?tab=repositories"><img src="assets/gothic/repos.svg" width="105" alt="Repositórios" /></a>
-  <a href="https://github.com/Ryanluskas?tab=followers"><img src="assets/gothic/seguidores.svg" width="105" alt="Seguidores" /></a>
-  <a href="https://github.com/Ryanluskas?tab=stars"><img src="assets/gothic/estrelas.svg" width="105" alt="Estrelas" /></a>
+  <a href="https://biography-murex.vercel.app/"><img src="assets/gothic/portfolio.svg" width="101" alt="Portfólio" /></a>
+  <a href="https://www.linkedin.com/in/ryanlukasdev/"><img src="assets/gothic/linkedin.svg" width="101" alt="LinkedIn" /></a>
+  <a href="https://github.com/Ryanluskas?tab=repositories"><img src="assets/gothic/repos.svg" width="101" alt="Repositórios" /></a>
+  <a href="https://github.com/Ryanluskas?tab=followers"><img src="assets/gothic/seguidores.svg" width="101" alt="Seguidores" /></a>
+  <a href="https://github.com/Ryanluskas?tab=stars"><img src="assets/gothic/estrelas.svg" width="101" alt="Estrelas" /></a>
 </p>
 
 <h2 align="center"><img src="assets/gothic/sobre.svg" width="360" alt="Sobre mim" /></h2>
